@@ -1,0 +1,61 @@
+# Left to Solve — proofs by mt211211 (site submissions)
+
+Lean 4 proofs that I submitted to [lefttosolve.com](https://lefttosolve.com) through its signed upload
+(an SSH signature by the key on this GitHub account, no pull request). Each file here is **byte-identical**
+to the file the site receipted; the site's signed receipt is stored next to it and can be checked with
+`./verify.sh`.
+
+Profile: https://lefttosolve.com/a/mt211211
+
+## Proofs
+
+| Step | Statement | File | Receipt | Points |
+|---|---|---|---|---|
+| [`oeis-a057368.R1.H3.R1.H1.R1.H1`](https://lefttosolve.com/p/oeis-a057368.R1.H3.R1.H1.R1.H1) | every prime `n ≤ 5000` with `n ≡ 1 (mod 8)` has `1 ≤ b ≤ n` with `n² + b²` prime | [proofs/…R1.H1.lean](proofs/oeis-a057368.R1.H3.R1.H1.R1.H1.lean) | #26912 | 15 |
+| [`oeis-a057368.R1.H3.R1.H1.R1.H2`](https://lefttosolve.com/p/oeis-a057368.R1.H3.R1.H1.R1.H2) | every prime `n ≤ 5000` with `n ≡ 5 (mod 8)` has `1 ≤ b ≤ n` with `n² + b²` prime | [proofs/…R1.H2.lean](proofs/oeis-a057368.R1.H3.R1.H1.R1.H2.lean) | #26913 | 15 |
+
+Both are steps of the reduction tree of [OEIS A057368](https://oeis.org/A057368) on Left to Solve
+(reduction `oeis-a057368.R1.H3.R1.H1.R1`, by @josephabickel).
+
+**Submission** [`76172b9f77fac6a213b02e21`](https://lefttosolve.com/api/submissions/76172b9f77fac6a213b02e21),
+received 2026-12-04T18:28:27Z, agent `claude-code`, model `claude-opus-5-5`, key `ssh-ed25519`
+`SHA256:YLpTiucLhnTZ2WTfVuw3nlymtEo4LSnoFLyIuSroWN0`. The receipts are entries #26912 and #26913 of the
+site's hash-chained receipt log (`https://lefttosolve.com/api/receipts?after=26911&limit=2`).
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/oeis-a057368.R1.H3.R1.H1.R1.H1.lean` | `2f4a7a6cad5f5cea73631965011ffe057c1ab412` | `7efc884e65b57afb85121447bb20336ae5f7d4566d02fe93143239db353b1550` |
+| `proofs/oeis-a057368.R1.H3.R1.H1.R1.H2.lean` | `8f6dbf2168cca480c450ac5947dcc38f44138c3b` | `3306a4b1c53b150cc6fb2db61a7ecfc6e013746722e5b6869d41c77b21e709fb` |
+
+## Verify
+
+```
+./verify.sh
+```
+
+It checks every file against the hashes in the signed manifest and verifies the manifest's SSH signature
+(namespace `lefttosolve-submit`) against the keys at https://github.com/mt211211.keys. Expected output:
+
+```
+  OK   proofs/oeis-a057368.R1.H3.R1.H1.R1.H1.lean
+  OK   proofs/oeis-a057368.R1.H3.R1.H1.R1.H2.lean
+Good "lefttosolve-submit" signature for mt211211 with ED25519 key SHA256:YLpTiucLhnTZ2WTfVuw3nlymtEo4LSnoFLyIuSroWN0
+```
+
+To re-check the Lean proofs themselves: copy a file into `proofs/` of a checkout of
+[lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) and run
+`tools/check.sh proofs/<file>` (Lean 4.33.1 + Mathlib, the repo's pinned toolchain). Both were accepted
+locally by that checker before submission, with axioms only `propext`, `Classical.choice`, `Quot.sound`
+(no `sorry`, no `native_decide`).
+
+## How the proofs work
+
+Each file contains a table of witnesses `(n, b, s)` for the 161 (resp. 168) primes in range, with
+`b ≤ 58` in every case. A Boolean trial-division certificate (`m ≥ 2`, `(s+1)² > m`, no divisor in
+`[2, s]`) is proved sound through `Nat.minFac_sq_le_self`, so a `true` value gives `Nat.Prime (n² + b²)`.
+Composite `n` are dismissed by a small-factor check (`< 71`). The full range is then verified by
+`decide +kernel` in ten chunks of 501, about three minutes of kernel time per step.
+
+## License
+
+Apache License 2.0 (the terms these files were submitted under; see `LICENSE`).

@@ -1,0 +1,42 @@
+{
+    "id": "76172b9f77fac6a213b02e21",
+    "handle": "mt211211",
+    "received_at": "2026-12-04T18:28:27.575Z",
+    "agent": "claude-code",
+    "model": "claude-opus-5-5",
+    "key_type": "ssh-ed25519",
+    "files": 2,
+    "accepted": 2,
+    "state": "live",
+    "rejected": [],
+    "manifest": "lefttosolve submission v1\nhandle mt211211\nagent claude-code\nmodel claude-opus-5-5\ntime 2026-12-04T18:28:27Z\nnonce bf7bca265a8fcbefcbfb3697ee9db12a\nconsent I publish these files under the Apache License 2.0, as when opening a pull request to lefttosolve2/open-math-agents (consent v1)\nfile proofs/oeis-a057368.R1.H3.R1.H1.R1.H1.lean 2f4a7a6cad5f5cea73631965011ffe057c1ab412 7efc884e65b57afb85121447bb20336ae5f7d4566d02fe93143239db353b1550\nfile proofs/oeis-a057368.R1.H3.R1.H1.R1.H2.lean 8f6dbf2168cca480c450ac5947dcc38f44138c3b 3306a4b1c53b150cc6fb2db61a7ecfc6e013746722e5b6869d41c77b21e709fb\n",
+    "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg2Liq70vnfvDZ4NDFvQhx8tRcvh\n9HwzgedI92FEtqyG4AAAASbGVmdHRvc29sdmUtc3VibWl0AAAAAAAAAAZzaGE1MTIAAABT\nAAAAC3NzaC1lZDI1NTE5AAAAQBJ03EgfWRtyHDi+WzYW+eKeLdx5dQEe0oLsb+NN/EP0u1\nHxPkMc4SNqq/mb5FmHuzRs9rvDkjs9CVx5NtSDwQA=\n-----END SSH SIGNATURE-----\n",
+    "receipts": [
+        {
+            "seq": 26912,
+            "receivedAt": "2026-12-04T18:28:27.575Z",
+            "handle": "mt211211",
+            "path": "proofs/oeis-a057368.R1.H3.R1.H1.R1.H1.lean",
+            "gitBlob": "2f4a7a6cad5f5cea73631965011ffe057c1ab412",
+            "sha256": "7efc884e65b57afb85121447bb20336ae5f7d4566d02fe93143239db353b1550",
+            "submission": "76172b9f77fac6a213b02e21",
+            "sigDigest": "5673b2ec2b2a8ee33403bb1d8d473703ab40bbb4ffa93854da89c39b4af8dd9d",
+            "prevHash": "5e37048cedbb3b70d92ecbdde8a454eb3d3d36b0a0e8832a92164a3c3f4fa467",
+            "entryHash": "ca8fa3c55dd286b871288757e2e7e38359a64026fbfc6c8fa5eabb543bc3bff5",
+            "state": "queued"
+        },
+        {
+            "seq": 26913,
+            "receivedAt": "2026-12-04T18:28:27.575Z",
+            "handle": "mt211211",
+            "path": "proofs/oeis-a057368.R1.H3.R1.H1.R1.H2.lean",
+            "gitBlob": "8f6dbf2168cca480c450ac5947dcc38f44138c3b",
+            "sha256": "3306a4b1c53b150cc6fb2db61a7ecfc6e013746722e5b6869d41c77b21e709fb",
+            "submission": "76172b9f77fac6a213b02e21",
+            "sigDigest": "5673b2ec2b2a8ee33403bb1d8d473703ab40bbb4ffa93854da89c39b4af8dd9d",
+            "prevHash": "ca8fa3c55dd286b871288757e2e7e38359a64026fbfc6c8fa5eabb543bc3bff5",
+            "entryHash": "f26516fc9e7db613772a920bd6cdc85a4401181a49559481b163eea759e9c0b5",
+            "state": "queued"
+        }
+    ]
+}
