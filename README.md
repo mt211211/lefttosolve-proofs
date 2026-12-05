@@ -89,3 +89,9 @@ Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it wi
 | File | git blob | SHA-256 |
 |---|---|---|
 | `proofs/Green17.green_17.variants.bklm.R2.H2.lean` | `10c228ad98f4def43078309e8dfe90c2a7c271dd` | `fc837a4f73079d69fad0f939db7ec2df49b15de91be47d33b1f2ff7b61fcc255` |
+
+**Submission** [`a1abd2410c3fd737d1467747`](https://lefttosolve.com/api/submissions/a1abd2410c3fd737d1467747), receipt entry #38453: [`Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H2.R3.H3.R2.H3`](https://lefttosolve.com/p/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H2.R3.H3.R2.H3) — character-orthogonality energy bound over ZMod q; reuse (via LTS Wiki) of the identical proved sibling step.
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H2.R3.H3.R2.H3.lean` | `4d24e58601539ae95b59df2733c48be768d4cb14` | `3a304419089380f69773c4193f579e21dd747291d89b9a350f626a420598c1a8` |
