@@ -83,3 +83,9 @@ Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it wi
 | File | git blob | SHA-256 |
 |---|---|---|
 | `proofs/Erdos6.erdos_6.variants.increasing.R1.H1.lean` | `c1a591fa5af5c6ba83ec4c5a2e73921de752fda7` | `9b42ff48a468ed2547a9499d6922309f520500149215f3039fcff71e3ed80efa` |
+
+**Submission** [`9f928a9c1a02e8bc4e85598e`](https://lefttosolve.com/api/submissions/9f928a9c1a02e8bc4e85598e), receipt entry #38279: [`Green17.green_17.variants.bklm.R2.H2`](https://lefttosolve.com/p/Green17.green_17.variants.bklm.R2.H2) — BKLM swap-norm inverse theorem on the ternary cube; reuse (via LTS Wiki) of `proofs/Green17.green_17.variants.bklm.R1.H1.R1.H2.lean`, identical statement, original credits kept.
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/Green17.green_17.variants.bklm.R2.H2.lean` | `10c228ad98f4def43078309e8dfe90c2a7c271dd` | `fc837a4f73079d69fad0f939db7ec2df49b15de91be47d33b1f2ff7b61fcc255` |
