@@ -107,3 +107,9 @@ Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it wi
 | File | git blob | SHA-256 |
 |---|---|---|
 | `proofs/oeis-a036559.R1.H1.lean` | `4370dea5272198204956681129daa640bed33fe9` | `e97410cb640e0ff0fbefe9875ad0524542ee31ccf911543638a9f53e3779f2dd` |
+
+**Submission** [`87d305e882f055aeae7980da`](https://lefttosolve.com/api/submissions/87d305e882f055aeae7980da), receipt entry #42421: [`Erdos556.erdos_556.variants.benevides_skokan_large_even.R2.H1.R1.H3`](https://lefttosolve.com/p/Erdos556.erdos_556.variants.benevides_skokan_large_even.R2.H1.R1.H3) — reuse: same proposition as R1.H4, already proved on Left to Solve (proof copied with its credits; target renamed H4→H3, two docstrings shortened to fit the 512 KiB limit).
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/Erdos556.erdos_556.variants.benevides_skokan_large_even.R2.H1.R1.H3.lean` | `5249f6ef82eb1346e5e169a453d63011bb0daf09` | `5eea49192a88d88438b6b0135f12919807f45664e228ca04c6fc8043bc2b5626` |
