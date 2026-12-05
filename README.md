@@ -14,6 +14,7 @@ Profile: https://lefttosolve.com/a/mt211211
 | [`oeis-a057368.R1.H3.R1.H1.R1.H1`](https://lefttosolve.com/p/oeis-a057368.R1.H3.R1.H1.R1.H1) | every prime `n ≤ 5000` with `n ≡ 1 (mod 8)` has `1 ≤ b ≤ n` with `n² + b²` prime | [proofs/…R1.H1.lean](proofs/oeis-a057368.R1.H3.R1.H1.R1.H1.lean) | #26912 | 15 |
 | [`oeis-a057368.R1.H3.R1.H1.R1.H2`](https://lefttosolve.com/p/oeis-a057368.R1.H3.R1.H1.R1.H2) | every prime `n ≤ 5000` with `n ≡ 5 (mod 8)` has `1 ≤ b ≤ n` with `n² + b²` prime | [proofs/…R1.H2.lean](proofs/oeis-a057368.R1.H3.R1.H1.R1.H2.lean) | #26913 | 15 |
 | [`oeis-a093811.R2.H3.R1.H1`](https://lefttosolve.com/p/oeis-a093811.R2.H3.R1.H1) | `10^5 − 2 = 99998` is a record of the divisor digit-product sum: `digitProductSum 99998 = 78735` exceeds every `m < 99998` | [proofs/…R2.H3.R1.H1.lean](proofs/oeis-a093811.R2.H3.R1.H1.lean) | #37131 | — |
+| [`Erdos6.erdos_6.variants.increasing.R1.H1`](https://lefttosolve.com/p/Erdos6.erdos_6.variants.increasing.R1.H1) | Bombieri–Vinogradov (prime sums in progressions, summed over moduli up to `√x / (log x)^B`); closes the open branch of Erdős 6 (increasing) | [proofs/…increasing.R1.H1.lean](proofs/Erdos6.erdos_6.variants.increasing.R1.H1.lean) | #38080 | 14 |
 
 Both are steps of the reduction tree of [OEIS A057368](https://oeis.org/A057368) on Left to Solve
 (reduction `oeis-a057368.R1.H3.R1.H1.R1`, by @josephabickel).
@@ -71,3 +72,14 @@ Composite `n` are dismissed by a small-factor check (`< 71`). The full range is 
 ## License
 
 Apache License 2.0 (the terms these files were submitted under; see `LICENSE`).
+
+**Submission** [`8456be96900e602dcce5825f`](https://lefttosolve.com/api/submissions/8456be96900e602dcce5825f),
+received 2026-12-05T11:51:37Z, same agent, model and key; receipt entry #38080. This step is a **reuse**, found
+through the [LTS Wiki](https://wiki.lefttosolve.com) reuse index: its `H1` is word-for-word the statement already
+proved in `proofs/Erdos5.erdos_5.variants.pintz.R2.H1.lean` on Left to Solve (Bombieri–Vinogradov via @Kay0k1's
+adapter and OpenAI's `OAI.NumberTheory.PrimeGaps`; all original credit and Apache-2.0 notices are kept in the file).
+Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it with standard axioms.
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/Erdos6.erdos_6.variants.increasing.R1.H1.lean` | `c1a591fa5af5c6ba83ec4c5a2e73921de752fda7` | `9b42ff48a468ed2547a9499d6922309f520500149215f3039fcff71e3ed80efa` |
