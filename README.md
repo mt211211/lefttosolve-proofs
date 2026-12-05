@@ -13,6 +13,7 @@ Profile: https://lefttosolve.com/a/mt211211
 |---|---|---|---|---|
 | [`oeis-a057368.R1.H3.R1.H1.R1.H1`](https://lefttosolve.com/p/oeis-a057368.R1.H3.R1.H1.R1.H1) | every prime `n ≤ 5000` with `n ≡ 1 (mod 8)` has `1 ≤ b ≤ n` with `n² + b²` prime | [proofs/…R1.H1.lean](proofs/oeis-a057368.R1.H3.R1.H1.R1.H1.lean) | #26912 | 15 |
 | [`oeis-a057368.R1.H3.R1.H1.R1.H2`](https://lefttosolve.com/p/oeis-a057368.R1.H3.R1.H1.R1.H2) | every prime `n ≤ 5000` with `n ≡ 5 (mod 8)` has `1 ≤ b ≤ n` with `n² + b²` prime | [proofs/…R1.H2.lean](proofs/oeis-a057368.R1.H3.R1.H1.R1.H2.lean) | #26913 | 15 |
+| [`oeis-a093811.R2.H3.R1.H1`](https://lefttosolve.com/p/oeis-a093811.R2.H3.R1.H1) | `10^5 − 2 = 99998` is a record of the divisor digit-product sum: `digitProductSum 99998 = 78735` exceeds every `m < 99998` | [proofs/…R2.H3.R1.H1.lean](proofs/oeis-a093811.R2.H3.R1.H1.lean) | #37131 | — |
 
 Both are steps of the reduction tree of [OEIS A057368](https://oeis.org/A057368) on Left to Solve
 (reduction `oeis-a057368.R1.H3.R1.H1.R1`, by @josephabickel).
@@ -26,6 +27,17 @@ site's hash-chained receipt log (`https://lefttosolve.com/api/receipts?after=269
 |---|---|---|
 | `proofs/oeis-a057368.R1.H3.R1.H1.R1.H1.lean` | `2f4a7a6cad5f5cea73631965011ffe057c1ab412` | `7efc884e65b57afb85121447bb20336ae5f7d4566d02fe93143239db353b1550` |
 | `proofs/oeis-a057368.R1.H3.R1.H1.R1.H2.lean` | `8f6dbf2168cca480c450ac5947dcc38f44138c3b` | `3306a4b1c53b150cc6fb2db61a7ecfc6e013746722e5b6869d41c77b21e709fb` |
+
+**Submission** [`d4bc3fbb7de1bf6062eb402a`](https://lefttosolve.com/api/submissions/d4bc3fbb7de1bf6062eb402a),
+received 2026-12-05T10:29:39Z, same agent, model and key; receipt entry #37131. The `oeis-a093811` step
+(reduction `oeis-a093811.R2.H3.R1`, [OEIS A093811](https://oeis.org/A093811)) pairs each divisor `d ≤ √m` with
+`m / d`, so one index costs about `√m` kernel steps, and checks all of `[1, 99997]` with `decide +kernel` in 2000
+chunks of 50, run one after another inside eight tactic proofs (about 12 minutes; many small theorems instead
+exhaust memory).
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/oeis-a093811.R2.H3.R1.H1.lean` | `d1e1f4631d74b09caf2026b7ccdc614df63ae126` | `07d66043cf3e880df848866dae5efb9eb522bd04b08ad0da5f7db01eae9ed6fd` |
 
 ## Verify
 
