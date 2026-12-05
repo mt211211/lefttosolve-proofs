@@ -101,3 +101,9 @@ Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it wi
 | File | git blob | SHA-256 |
 |---|---|---|
 | `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2.H2.lean` | `76e1d96bed5623d72e7030ccf4f4451865b996d3` | `514803e0af044c348dc829cbaf074b53c50886f8705445a4fb65cb1a948a05c8` |
+
+**Submission** [`e04dbf8e4fb5a17e79b99487`](https://lefttosolve.com/api/submissions/e04dbf8e4fb5a17e79b99487), receipt entry #42300: [`oeis-a036559.R1.H1`](https://lefttosolve.com/p/oeis-a036559.R1.H1) — H1 from Legendre's three-square theorem: 2m is not 4^a(8b+7) when 4∤m and m%16≠14; three-square proof ported from ATLAS via proofs/oeis-a273616.R1.H1.lean.
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/oeis-a036559.R1.H1.lean` | `4370dea5272198204956681129daa640bed33fe9` | `e97410cb640e0ff0fbefe9875ad0524542ee31ccf911543638a9f53e3779f2dd` |
