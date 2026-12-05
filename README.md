@@ -119,3 +119,9 @@ Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it wi
 | File | git blob | SHA-256 |
 |---|---|---|
 | `proofs/Erdos963.erdos_963.parts.ii.R3.H1.lean` | `645c7f8688e6712a88c08d76b172b749e1879736` | `c7267f58bd116b5cb5c593d2682a2896df8ae0af76071dbc0499b81ccab0d907` |
+
+**Submission** [`6907d821d1351ad3b65a78ce`](https://lefttosolve.com/api/submissions/6907d821d1351ad3b65a78ce), receipt entry #44938: [`mo-250801.R2.H1`](https://lefttosolve.com/p/mo-250801.R2.H1) — Minkowski convex-body proof of the ternary lattice bound (nonzero (x,y,z) with a|y-rz, b|z-sx, c|x-ty and ax²+by²+cz² < 2abc).
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/mo-250801.R2.H1.lean` | `0b1debcf712492bb36d69f89a06de01d6d20ac72` | `2ca4e654991437b9d724b9c3983a9e5d3030a1c0073c3a5d4c2e55f47c8fa23e` |
