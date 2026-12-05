@@ -95,3 +95,9 @@ Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it wi
 | File | git blob | SHA-256 |
 |---|---|---|
 | `proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H2.R3.H3.R2.H3.lean` | `4d24e58601539ae95b59df2733c48be768d4cb14` | `3a304419089380f69773c4193f579e21dd747291d89b9a350f626a420598c1a8` |
+
+**Submission** [`0798b10e935db62918a7e15e`](https://lefttosolve.com/api/submissions/0798b10e935db62918a7e15e), receipt entry #38582: [`CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2.H2`](https://lefttosolve.com/p/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2.H2) — every odd prime p has 2^j ≡ 1 (mod p) for some j > 0 (Euler–Fermat, j = p − 1); new 10-line proof.
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2.H2.lean` | `76e1d96bed5623d72e7030ccf4f4451865b996d3` | `514803e0af044c348dc829cbaf074b53c50886f8705445a4fb65cb1a948a05c8` |
