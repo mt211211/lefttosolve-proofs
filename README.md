@@ -125,3 +125,9 @@ Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it wi
 | File | git blob | SHA-256 |
 |---|---|---|
 | `proofs/mo-250801.R2.H1.lean` | `0b1debcf712492bb36d69f89a06de01d6d20ac72` | `2ca4e654991437b9d724b9c3983a9e5d3030a1c0073c3a5d4c2e55f47c8fa23e` |
+
+**Submission** [`4d41ff181f929f7840898691`](https://lefttosolve.com/api/submissions/4d41ff181f929f7840898691), receipt entry #45012: [`Erdos1049.erdos_1049.R1.H2.R1.H1`](https://lefttosolve.com/p/Erdos1049.erdos_1049.R1.H2.R1.H1) — comparison proof of the divisor Lambert-series tail bound 0 ≤ R ≤ (N+1)r^(N+1)/(1-r)^2.
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/Erdos1049.erdos_1049.R1.H2.R1.H1.lean` | `830400b00737cbdacdede905c276056aa637ef25` | `f4ebda72ba5d6c6e015be134bf53c23e6e93f55489845203f122950809da3d40` |
