@@ -113,3 +113,9 @@ Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it wi
 | File | git blob | SHA-256 |
 |---|---|---|
 | `proofs/Erdos556.erdos_556.variants.benevides_skokan_large_even.R2.H1.R1.H3.lean` | `5249f6ef82eb1346e5e169a453d63011bb0daf09` | `5eea49192a88d88438b6b0135f12919807f45664e228ca04c6fc8043bc2b5626` |
+
+**Submission** [`a6462950cb1f9839310ae19b`](https://lefttosolve.com/api/submissions/a6462950cb1f9839310ae19b), receipt entry #43928: [`Erdos963.erdos_963.parts.ii.R3.H1`](https://lefttosolve.com/p/Erdos963.erdos_963.parts.ii.R3.H1) — every 4..63 positive reals contain a dissociated subset of size floor(log2 n)+1; reuses the real-number bounds (7->4, 14->5, 32->6) from the merged R1.H4.R1.H1.R1.H2 proof plus a new 4->3 case.
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/Erdos963.erdos_963.parts.ii.R3.H1.lean` | `645c7f8688e6712a88c08d76b172b749e1879736` | `c7267f58bd116b5cb5c593d2682a2896df8ae0af76071dbc0499b81ccab0d907` |
