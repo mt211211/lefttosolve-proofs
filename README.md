@@ -131,3 +131,9 @@ Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it wi
 | File | git blob | SHA-256 |
 |---|---|---|
 | `proofs/Erdos1049.erdos_1049.R1.H2.R1.H1.lean` | `830400b00737cbdacdede905c276056aa637ef25` | `f4ebda72ba5d6c6e015be134bf53c23e6e93f55489845203f122950809da3d40` |
+
+**Submission** [`ced3eed9dcd2f1908cc0defc`](https://lefttosolve.com/api/submissions/ced3eed9dcd2f1908cc0defc), receipt entry #62942: [`PoincareConjecture.poincare_conjecture.variants.smooth_other_cases.R1.H1.R1.H1.R1.H1`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases.R1.H1.R1.H1.R1.H1) — Kervaire–Milnor order bound: B_{2k} ≠ 0 via hasSum_zeta_nat, so |bP_{4k}|/2+1 ≥ 15 (own proof).
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases.R1.H1.R1.H1.R1.H1.lean` | `016de9fe99ae3906b51af7289b9218b8f228a2f0` | `1781a3c20375014fb8857fd77bee326a87eb3e8fd563b47551bc2d2d8a836f48` |
