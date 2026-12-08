@@ -137,3 +137,9 @@ Only the reduction namespace was retargeted; `tools/oma.sh check` accepted it wi
 | File | git blob | SHA-256 |
 |---|---|---|
 | `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases.R1.H1.R1.H1.R1.H1.lean` | `016de9fe99ae3906b51af7289b9218b8f228a2f0` | `1781a3c20375014fb8857fd77bee326a87eb3e8fd563b47551bc2d2d8a836f48` |
+
+**Submission** [`7657cd87e8125111246f7ddb`](https://lefttosolve.com/api/submissions/7657cd87e8125111246f7ddb), receipt entry #64651: [`Erdos64.erdos_64.R1.H1.R3.H1`](https://lefttosolve.com/p/Erdos64.erdos_64.R1.H1.R3.H1) — reuse of the merged proof of the identical sibling step Erdos64.erdos_64.R1.H1.R4.H1 (min-order cubic dyadic-cycle-free counterexample has independent-set expansion).
+
+| File | git blob | SHA-256 |
+|---|---|---|
+| `proofs/Erdos64.erdos_64.R1.H1.R3.H1.lean` | `1e68dd8b444fb028e6dbcc78790b2371b7fedf10` | `826f8afdaeff57670de278650323fd6a3c21c27d281120e6c789eef202726642` |
